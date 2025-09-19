@@ -1,0 +1,187 @@
+ /* Reset básico */
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     font-family: 'Poppins', sans-serif;
+     background: #f4f6f9;
+     color: #333;
+     line-height: 1.6;
+ }
+
+ header {
+     background: #1a2a6c;
+     color: #fff;
+     text-align: center;
+     padding: 30px 20px;
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+ }
+
+ header img {
+     width: 150px;
+     height: 150px;
+     border-radius: 50%;
+     border: 4px solid #fff;
+     margin-bottom: 15px;
+ }
+
+ header h1 {
+     font-size: 2rem;
+ }
+
+ header h2 {
+     font-weight: 300;
+     font-size: 1.2rem;
+ }
+
+ nav {
+     margin-top: 15px;
+ }
+
+ nav a {
+     color: #fff;
+     margin: 0 10px;
+     text-decoration: none;
+     font-weight: 600;
+     transition: color 0.3s;
+ }
+
+ nav a:hover {
+     color: #ffd700;
+ }
+
+ main {
+     max-width: 900px;
+     margin: 20px auto;
+     padding: 0 20px;
+ }
+
+ section {
+     background: #fff;
+     margin-bottom: 20px;
+     padding: 20px;
+     border-radius: 8px;
+     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+ }
+
+ section h2 {
+     margin-bottom: 10px;
+     color: #1a2a6c;
+ }
+
+ table {
+     width: 100%;
+     border-collapse: collapse;
+     margin-top: 10px;
+ }
+
+ table,
+ th,
+ td {
+     border: 1px solid #ccc;
+     padding: 8px;
+     text-align: left;
+ }
+
+ table tr:nth-child(even) {
+     background: #f9f9f9;
+ }
+
+ ul {
+     margin-left: 20px;
+ }
+
+ .habilidade {
+     margin: 10px 0;
+ }
+
+ .barra {
+     background: #ddd;
+     border-radius: 20px;
+     overflow: hidden;
+     height: 15px;
+ }
+
+ .nivel {
+     height: 100%;
+     background: #1a2a6c;
+     text-align: right;
+     padding-right: 5px;
+     color: #fff;
+     font-size: 0.8rem;
+ }
+
+ .nivel-html {
+     width: 80%;
+ }
+
+ .nivel-css {
+     width: 70%
+ }
+
+ .nivel-js {
+     width: 95%;
+ }
+
+
+ form label {
+     display: block;
+     margin-top: 10px;
+     font-weight: 600;
+ }
+
+ input,
+ textarea,
+ select {
+     width: 100%;
+     padding: 8px;
+     margin-top: 5px;
+     border: 1px solid #ccc;
+     border-radius: 5px;
+ }
+
+ button {
+     margin-top: 15px;
+     padding: 10px 20px;
+     background: #1a2a6c;
+     color: #fff;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+     transition: background 0.3s;
+ }
+
+ button:hover {
+     background: #27408b;
+ }
+
+ footer {
+     text-align: center;
+     padding: 15px;
+     background: #1a2a6c;
+     color: #fff;
+     margin-top: 20px;
+ }
+
+ footer a {
+     color: #ffd700;
+     margin: 0 8px;
+     text-decoration: none;
+ }
+
+ /* Responsividade */
+ @media (max-width: 600px) {
+     header h1 {
+         font-size: 1.5rem;
+     }
+
+     nav a {
+         display: block;
+         margin: 5px 0;
+     }
+ }
